@@ -2,7 +2,9 @@
 
 An anime-inspired 3D browser game by [Aditya Divte](https://www.instagram.com/aditya_divte/).
 
-Travel through a portal into the old city, visit the Taj Mahal, and face the Hour Eater. Explore by rocket flight, switch between bionic weapons, or take a break to judge the chai rivalry at Marigold Tea Court.
+Travel through a portal into the old world and witness the breathtaking beauty of the Taj Mahal. But your journey through time comes at a cost. The fabric of time tears apart, opening gateways for monstrous creatures and the terrifying Hour Eater.
+
+Soar through the city with rocket-powered flight, unleash devastating bionic weapons, or take a break from the chaos to judge the ultimate chai rivalry at Marigold Tea Court.
 
 ## Run locally
 
