@@ -1,0 +1,142 @@
+{
+  "provider": "ElevenLabs",
+  "model": "eleven_v4",
+  "clips": [
+    {
+      "file": "line0.mp3",
+      "speaker": "MBBS",
+      "name": "Madan- Calm & Friendly",
+      "voice_id": "wvNFZr1e8po4J7iOEvfr",
+      "generation_id": "U66o9qylFyc8xCtiKEFH",
+      "text": "Hands off my kettle!"
+    },
+    {
+      "file": "line1.mp3",
+      "speaker": "Jolly",
+      "name": "Milind – Confident, Crisp Social Media",
+      "voice_id": "xcb9zomUMLAKPdxvQU1c",
+      "generation_id": "O6r3HSvl0peiMf3ZkU5P",
+      "text": "Then stop calling my chai bathwater!"
+    },
+    {
+      "file": "line2.mp3",
+      "speaker": "MBBS",
+      "name": "Madan- Calm & Friendly",
+      "voice_id": "wvNFZr1e8po4J7iOEvfr",
+      "generation_id": "aQmz6nuW0GgdiZokHCQ6",
+      "text": "It’s all foam!"
+    },
+    {
+      "file": "line3.mp3",
+      "speaker": "Kailasa",
+      "name": "Charlie - Deep, Confident, Energetic",
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "generation_id": "tZVhYQc8MCtiAJAsXIYS",
+      "text": "Enough! Both of you brew. I’ll taste them in order."
+    },
+    {
+      "file": "line4.mp3",
+      "speaker": "MBBS",
+      "name": "Madan- Calm & Friendly",
+      "voice_id": "wvNFZr1e8po4J7iOEvfr",
+      "generation_id": "FASd2M6w0DGN7bGgKrQX",
+      "text": "Crush the ginger. Bring it to a boil. Twice. That’s the secret."
+    },
+    {
+      "file": "line5.mp3",
+      "speaker": "Jolly",
+      "name": "Milind – Confident, Crisp Social Media",
+      "voice_id": "xcb9zomUMLAKPdxvQU1c",
+      "generation_id": "ox9lyW6crsuRtjBpHDA8",
+      "text": "Doctor, hold my saucer."
+    },
+    {
+      "file": "line6.mp3",
+      "speaker": "Kailasa",
+      "name": "Charlie - Deep, Confident, Energetic",
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "generation_id": "HxoGIrKXZuV9TAyaD6Ld",
+      "text": "Is he skipping rope with the chai?"
+    },
+    {
+      "file": "line7.mp3",
+      "speaker": "MBBS",
+      "name": "Madan- Calm & Friendly",
+      "voice_id": "wvNFZr1e8po4J7iOEvfr",
+      "generation_id": "n4deICGlQVkJtCWUypZG",
+      "text": "That’s my whole week’s milk!"
+    },
+    {
+      "file": "line8.mp3",
+      "speaker": "Jolly",
+      "name": "Milind – Confident, Crisp Social Media",
+      "voice_id": "xcb9zomUMLAKPdxvQU1c",
+      "generation_id": "cM9vTQHwy1rgMNh8usvk",
+      "text": "Every drop back in the cup!"
+    },
+    {
+      "file": "line9.mp3",
+      "speaker": "Kailasa",
+      "name": "Charlie - Deep, Confident, Energetic",
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "generation_id": "0kI96dt6E4sHC11JWp7A",
+      "text": "Both ready? Doctor first."
+    },
+    {
+      "file": "line10.mp3",
+      "speaker": "MBBS",
+      "name": "Madan- Calm & Friendly",
+      "voice_id": "wvNFZr1e8po4J7iOEvfr",
+      "generation_id": "M31H0HEPiPc4kiexBX6G",
+      "text": "Small sips, please."
+    },
+    {
+      "file": "line11.mp3",
+      "speaker": "Kailasa",
+      "name": "Charlie - Deep, Confident, Energetic",
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "generation_id": "R482NQnLsYa0guUFtH0C",
+      "text": "Walk a straight line? Easy."
+    },
+    {
+      "file": "line12.mp3",
+      "speaker": "Jolly",
+      "name": "Milind – Confident, Crisp Social Media",
+      "voice_id": "xcb9zomUMLAKPdxvQU1c",
+      "generation_id": "ZC1IcGOsH7bvClZ76lQy",
+      "text": "Now mine. Mind the landing!"
+    },
+    {
+      "file": "line13.mp3",
+      "speaker": "Kailasa",
+      "name": "Charlie - Deep, Confident, Energetic",
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "generation_id": "kANi2iCYCO0fcqxzCZx0",
+      "text": "Is that car moving… or am I?"
+    },
+    {
+      "file": "line14.mp3",
+      "speaker": "Jolly",
+      "name": "Milind – Confident, Crisp Social Media",
+      "voice_id": "xcb9zomUMLAKPdxvQU1c",
+      "generation_id": "szgZcC6ifAY345cQrhJB",
+      "text": "Fine, Doctor. Write me a prescription for that ginger."
+    },
+    {
+      "file": "line15.mp3",
+      "speaker": "MBBS",
+      "name": "Madan- Calm & Friendly",
+      "voice_id": "wvNFZr1e8po4J7iOEvfr",
+      "generation_id": "chcbOYwTOenDiWOzzth0",
+      "text": "Teach me that pour. But my feet stay on the ground."
+    },
+    {
+      "file": "line16.mp3",
+      "speaker": "Kailasa",
+      "name": "Charlie - Deep, Confident, Energetic",
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "generation_id": "6hgwR4M52OSS1qSyyu8a",
+      "text": "Tomorrow, try them together. I’ll be first in line."
+    }
+  ]
+}

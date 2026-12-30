@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kailasa Nagari — 3D Ancient-Modern Indian Temple City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/chai.css?v=rush10" />
+  <link rel="stylesheet" href="./src/styles.css?v=credits18" />
+  <script type="importmap">
+    {
+      "imports": {
+        "./src/chapter.js": "./src/chapter.js?v=acting3",
+        "./src/stillPetals.js": "./src/stillPetals.js?v=wide4",
+        "./src/acrobatics.js": "./src/acrobatics.js?v=duet1",
+        "./src/strikeFX.js": "./src/strikeFX.js?v=duet1",
+        "./src/collapse.js": "./src/collapse.js?v=spine2",
+        "./src/breakableBatch.js": "./src/breakableBatch.js?v=spine2",
+        "./src/borrowedSecond.js": "./src/borrowedSecond.js?v=acting3",
+        "./src/wormCinema.js": "./src/wormCinema.js?v=fall5",
+        "./src/parks.js": "./src/parks.js?v=spine2",
+        "./src/surfaces.js": "./src/surfaces.js?v=market5",
+        "./src/vehicles_scooters.js": "./src/vehicles_scooters.js?v=surface2",
+        "./src/vehicles_cars.js": "./src/vehicles_cars.js?v=surface2",
+        "./src/vehicles_heavy.js": "./src/vehicles_heavy.js?v=surface2",
+        "./src/vehicles.js": "./src/vehicles.js?v=surface2",
+        "./src/lotusPond.js": "./src/lotusPond.js?v=surface2",
+        "./src/detailing.js": "./src/detailing.js?v=spine2",
+        "./src/kedarnath.js": "./src/kedarnath.js?v=surface2",
+        "./src/ruins.js": "./src/ruins.js?v=surface2",
+        "./src/tajMahal.js": "./src/tajMahal.js?v=surface2",
+        "./src/masonry.js": "./src/masonry.js?v=surface2",
+        "./src/flowers.js": "./src/flowers.js?v=surface2",
+        "./src/districts.js": "./src/districts.js?v=market5",
+        "./src/district.js": "./src/district.js?v=surface2",
+        "./src/keeper.js": "./src/keeper.js?v=acting3",
+        "./src/player.js": "./src/player.js?v=rush10",
+        "./src/voice.js": "./src/voice.js?v=rush10",
+        "./src/vendors.js": "./src/vendors.js?v=rush10",
+        "./src/cityBatches.js": "./src/cityBatches.js?v=market4",
+        "./src/teaDream.js": "./src/teaDream.js?v=recovery13",
+        "./src/teaCourt.js": "./src/teaCourt.js?v=rush10",
+        "./src/teaShow.js": "./src/teaShow.js?v=rush10",
+        "./src/chai.js": "./src/chai.js?v=questKey15",
+        "./src/npcs.js": "./src/npcs.js?v=rush10",
+        "./src/impacts.js": "./src/impacts.js?v=fall5",
+        "./src/festival.js": "./src/festival.js?v=spine2",
+        "./src/architecture.js": "./src/architecture.js?v=surface2",
+        "./src/buildings.js": "./src/buildings.js?v=market5",
+        "./src/neighborhoods.js": "./src/neighborhoods.js?v=spine2",
+        "./src/combat.js": "./src/combat.js?v=market5",
+        "./src/hourEater.js": "./src/hourEater.js?v=spine2",
+        "./src/myth.js": "./src/myth.js?v=fall5",
+        "./src/armSkills.js": "./src/armSkills.js?v=hour-eater-2",
+        "./src/armPowers.js": "./src/armPowers.js?v=hour-eater-2",
+        "./src/skyHunter.js": "./src/skyHunter.js?v=motion1",
+        "./src/wheelFX.js": "./src/wheelFX.js?v=hour-eater-2",
+        "./src/world.js": "./src/world.js?v=arrival16",
+        "./src/particles.js": "./src/particles.js?v=arrival16",
+        "./src/performance.js": "./src/performance.js?v=perf14",
+        "./src/kit.js": "./src/kit.js?v=free1",
+        "./src/groves.js": "./src/groves.js?v=spine2",
+        "./src/autoGlass.js": "./src/autoGlass.js?v=surface2",
+        "./src/cityLife.js": "./src/cityLife.js?v=hour-eater-2",
+        "./src/timeGate.js": "./src/timeGate.js?v=arrival16",
+        "./src/lod.js": "./src/lod.js?v=hour-eater-2",
+        "./src/spiderverse.js": "./src/spiderverse.js?v=perf14",
+        "./src/edgeFilter.js": "./src/edgeFilter.js?v=hour-eater-2",
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+        "@pixiv/three-vrm": "https://cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.2.0/lib/three-vrm.module.min.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="game-container"></div>
+  <button id="fullscreen-toggle" type="button" aria-pressed="false">F11　 Fullscreen</button>
+
+  <section id="time-gate" aria-label="Main menu">
+    <div class="gate-title">
+      <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" aria-hidden="true">
+        <circle cx="48" cy="48" r="36" stroke-dasharray="1 3.71" stroke-width="5"/>
+        <circle cx="48" cy="48" r="30"/><path d="M48 1 59 38 95 48 59 58 48 95 37 58 1 48 37 38Z"/>
+        <path d="M30 29H66L48 49 66 67H30L48 49Z" stroke-width="2"/>
+        <path d="M36 33H60L48 45ZM36 64H60L48 54Z" fill="currentColor"/>
+      </svg>
+      <h1>Kailasa<span>Nagari</span></h1>
+      <div class="gate-sub">A fracture in time</div>
+      <button type="button" id="gate-play" disabled>Loading…</button>
+      <div class="gate-credit">
+        <span>Made by <strong>Aditya Divte</strong></span>
+        <span class="gate-social">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="6"/>
+            <circle cx="12" cy="12" r="4.5"/>
+            <circle cx="18" cy="6" r="1.3" fill="currentColor" stroke="none"/>
+          </svg>
+          <span>Instagram - <a href="https://www.instagram.com/aditya_divte/" target="_blank" rel="noopener noreferrer">@aditya_divte</a></span>
+        </span>
+      </div>
+    </div>
+    <div class="gate-location">Temporal Research Facility <b> / </b> Chamber 01</div>
+    <button id="gate-skip" type="button" hidden>Enter　 Skip</button>
+    <div class="gate-flash"></div>
+  </section>
+  <!-- Pause and control guide -->
+  <div id="start-overlay" class="overlay hidden">
+    <div class="title-card">
+      <div class="sanskrit-subtitle">कैलास नगरी — AJANTA · ELLORA HERITAGE</div>
+      <h1>Kailasa Nagari</h1>
+      <p class="tagline">Press G to train. Change direction between hits. Try two punches, then J for a synchronized finish.</p>
+      <div id="move-list">
+        <div id="move-tabs" aria-label="Combo guide">
+          <button type="button">Hand · LMB</button>
+          <button type="button">Bionic · J or Shift + LMB</button>
+          <button type="button">Blade · B then LMB</button>
+        </div>
+        <div id="move-rows"></div>
+      </div>
+      <div class="controls-grid">
+        <div><kbd>Scroll</kbd> or <kbd>6</kbd> Hand / <kbd>7</kbd> Blades / <kbd>8</kbd> Guns</div>
+        <div><kbd>B</kbd> Deploy / Fold blades</div>
+        <div><kbd>Gun LMB</kbd> Gatling</div>
+        <div><kbd>Gun RMB</kbd> Grenade</div>
+        <div><kbd>Hold LMB</kbd> Hand launcher</div>
+        <div><kbd>RMB</kbd><kbd>U</kbd> Rocket punch</div>
+        <div><kbd>K</kbd> Rockets</div>
+        <div><kbd>L</kbd> Magnetic pull</div>
+        <div><kbd>Q</kbd> Dodge / Dash</div>
+        <div><kbd>C</kbd> Reflect</div>
+        <div><kbd>R</kbd> Meteor dive</div>
+        <div><kbd>G</kbd> Start / End battle</div>
+        <div><kbd>1</kbd> Heal · 20+ focus</div>
+        <div><kbd>2</kbd> Finish · 50 focus</div>
+        <div><kbd>3</kbd> Overdrive · 35 focus</div>
+        <div><kbd>4</kbd> Throw debris</div>
+        <div><kbd>WASD</kbd> Move / Attack angle</div>
+        <div><kbd>Shift</kbd> Sprint / Boost</div>
+        <div><kbd>Space</kbd> Jump / Hold for hyper</div>
+        <div><kbd>F</kbd> Rocket flight / Glider</div>
+        <div><kbd>X</kbd> Bionic vault kick</div>
+        <div><kbd>N</kbd> Cyclone · A/D + Q Air dodge</div>
+        <div><kbd>O</kbd> Walk · C to descend</div>
+        <div><kbd>Z</kbd> Backflip</div>
+        <div><kbd>Hold MMB</kbd> Select · Release to cast</div>
+        <div><kbd>MMB</kbd><kbd>E</kbd> Ability / Talk</div>
+        <div><kbd>T</kbd> Lighting</div>
+        <div><kbd>V</kbd> Switch view</div>
+        <div><kbd>Tab</kbd> City map</div>
+        <div><kbd>9</kbd> Open / close side quests</div>
+        <div><kbd>F2</kbd> Photo mode</div>
+        <div><kbd>F3</kbd> Camera</div>
+        <div><kbd>F4</kbd> Objectives</div>
+        <div><kbd>F6</kbd> Contrast · <kbd>F7</kbd> Taj Mahal</div>
+        <div><kbd>I</kbd> Invert look</div>
+        <div><kbd>P</kbd> Replay arrival</div>
+        <div><kbd>Esc</kbd> Resume / Pause</div>
+      </div>
+      <button id="start-btn" class="primary-btn">Resume</button>
+    </div>
+  </div>
+
+  <div id="field-panel" hidden></div>
+
+  <!-- GTA V-Style Slow-Motion "DEAD" Cinematic Overlay -->
+  <div id="dead-overlay" class="dead-overlay hidden" aria-live="assertive">
+    <div id="dead-flash" class="dead-flash"></div>
+    <div id="dead-band" class="dead-band">
+      <div class="dead-title">DEAD</div>
+      <div id="dead-sub" class="dead-sub">Press <kbd>Space</kbd> or <kbd>Enter</kbd> to Respawn</div>
+    </div>
+    <div id="dead-fade" class="dead-fade"></div>
+  </div>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div id="skip-hint"><kbd>Enter</kbd> Skip arrival</div>
+    <div id="top-bar">
+      <div class="location-pill">
+        <span class="dot"></span>
+        <span id="location-name">Rajpath Heritage Boulevard</span>
+      </div>
+      <div class="status-pills">
+        <span id="mood-pill" class="pill">Golden Hour</span>
+      </div>
+    </div>
+
+    <div id="crosshair"></div>
+
+    <!-- Chapter I Cinematic Story Subtitle Card -->
+    <div id="story-subtitle" class="hidden">
+      <div class="story-sub-tag">CHAPTER I · DIMENSIONAL ARRIVAL</div>
+      <div id="story-sub-text"></div>
+    </div>
+
+    <!-- Anime-Style Character Health & Bionic Energy Bar -->
+    <div id="anime-vitals">
+      <div class="anime-emblem">
+        <span class="emblem-core"></span>
+        <span class="emblem-lv">LV.01</span>
+      </div>
+      <div class="anime-bars">
+        <div class="anime-hp-header">
+          <span class="anime-char-name">KAILASA · BIONIC UNIT</span>
+          <span id="anime-hp-text">100 / 100</span>
+        </div>
+        <div class="anime-hp-frame">
+          <div id="anime-hp-trail"></div>
+          <div id="anime-hp-fill"></div>
+          <div class="anime-hp-ticks"></div>
+        </div>
+        <div class="anime-charge-frame">
+          <div id="anime-charge-fill"></div>
+        </div>
+        <span id="flight-time" hidden></span>
+      </div>
+    </div>
+
+    <!-- Bottom-Left Square Active Bionic Weapon HUD (custom SVG icons, no emojis) -->
+    <div id="weapon-slot" class="weapon-slot" data-mode="hand">
+      <div class="weapon-corner tl"></div>
+      <div class="weapon-corner br"></div>
+      <!-- Normal Bionic Hand -->
+      <svg class="w-icon w-hand" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M22 34V18a3 3 0 1 1 6 0v12m0-15a3 3 0 1 1 6 0v15m0-12a3 3 0 1 1 6 0v14m0-8a3 3 0 1 1 6 0v16c0 9-6 16-15 16h-2c-8 0-14-5-17-12l-3-7a3 3 0 0 1 5.4-2.6L22 34Z" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="23" y="40" width="16" height="8" rx="2" fill="rgba(78,242,255,0.28)" stroke="#4ef2ff" stroke-width="2"/>
+        <circle cx="31" cy="44" r="2" fill="#ffd875"/>
+      </svg>
+      <!-- Bionic Energy Blade -->
+      <svg class="w-icon w-blade" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 50L44 10l8 2-2 8L20 52l-8-2Z" fill="rgba(78,242,255,0.22)" stroke="#4ef2ff" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M17 45L45 15" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+        <path d="M10 42l12 12" stroke="#ffd875" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M8 56l6-6" stroke="#f0f3f8" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <!-- Bionic Cyber-Glider -->
+      <svg class="w-icon w-glider" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 16l24 22-14-4-10 10-10-10-14 4L32 16Z" fill="rgba(78,242,255,0.2)" stroke="#4ef2ff" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M32 16v28" stroke="#ffd875" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="32" cy="28" r="3" fill="#ffffff"/>
+      </svg>
+      <!-- Twin Rocket Flight / Booster -->
+      <svg class="w-icon w-rocket" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M22 14l6 8v18h-12V22l6-8Zm20 0l6 8v18H36V22l6-8Z" fill="rgba(255,216,117,0.18)" stroke="#f0f3f8" stroke-width="2.8" stroke-linejoin="round"/>
+        <path d="M18 40l4 14 4-14m12 0l4 14 4-14" fill="rgba(255,120,40,0.45)" stroke="#ff8c32" stroke-width="2.4" stroke-linejoin="round"/>
+        <line x1="28" y1="28" x2="36" y2="28" stroke="#4ef2ff" stroke-width="3"/>
+      </svg>
+      <!-- Transforming Bionic Plasma Gun -->
+      <svg class="w-icon w-gun" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 26h32l8-4h4v12h-4l-6-2h-16l-6 18H12l4-18h-6v-6Z" fill="rgba(255,216,117,0.2)" stroke="#ffd875" stroke-width="2.8" stroke-linejoin="round"/>
+        <line x1="16" y1="26" x2="40" y2="26" stroke="#4ef2ff" stroke-width="3"/>
+        <circle cx="52" cy="28" r="3" fill="#4ef2ff"/>
+      </svg>
+      <div class="weapon-label" id="weapon-slot-label">BIONIC HAND</div>
+      <div class="weapon-key">ACTIVE</div>
+    </div>
+
+    <div id="weapon" hidden>◆　BLADE MODE　·　B to fold</div>
+    <div id="hits" hidden></div>
+    <div id="chain" hidden></div>
+    <div id="combat-event" hidden></div>
+    <div id="focus-meter" hidden></div>
+    <div id="wheel" hidden>
+      <div class="skill-center"><small id="arm-type"></small><b id="wheel-title"></b>
+        <div id="skill-hint"></div><small id="skill-time"></small>
+      </div>
+      <div class="skill-keys"><kbd>MMB ↑</kbd> Release to cast　 <kbd>RMB</kbd> Cancel</div>
+    </div>
+    <aside id="arm-picker" aria-label="Bionic arms">
+      <div class="wheel-guide">
+        <svg viewBox="0 0 24 34" width="21" height="30" aria-hidden="true"><rect x="2" y="1" width="20" height="32" rx="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 16h20M12 1v5" stroke="currentColor"/><rect x="9" y="5" width="6" height="10" rx="3" fill="#ffda83"/></svg>
+        <div><strong>Ability wheel</strong><span>Hold middle mouse</span><small>Click to cast</small></div>
+      </div>
+      <div class="arm-track"></div>
+      <div class="arm-caption">↕　SCROLL TO SWITCH</div>
+    </aside>
+    <div id="combat" hidden>
+      <strong></strong>
+      <div>
+        <span><kbd>LMB</kbd><b id="primary-label">Attack</b></span>
+        <span><kbd>U</kbd><b data-key="U" data-label="Rush">Rush</b></span>
+        <span><kbd>Q</kbd><b data-key="Q" data-label="Dodge">Dodge</b></span>
+        <span><kbd>J</kbd><b data-key="J" data-label="Bionic">Bionic</b></span>
+        <span><kbd>1</kbd> Heal</span><span id="finish-slot"><kbd>2</kbd> Finish</span>
+        <span><kbd>3</kbd> Suit</span><span><kbd>E</kbd><b id="gadget-label">Rocket Palm</b></span>
+      </div>
+      <small><span id="combat-weapon">WASD + J　 ·　B Blades　 ·　K Rockets</span><span id="training-exit">　 ·　G End</span></small>
+    </div>
+    <div id="controls-hint">
+      <kbd>G</kbd> Battle　<span id="gear-hint"><kbd>J</kbd> Bionic　<kbd>B</kbd> Blade</span>　<kbd>F</kbd> Fly　<kbd>Esc</kbd> Controls
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js?v=arrival16"></script>
+</body>
+</html>

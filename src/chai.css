@@ -1,0 +1,30 @@
+.tea-tab,.tea-hint,.tea-action {
+  color:#fff3d4; font:600 13px/1.45 Inter,sans-serif;
+  background:#151623ed; border:1px solid #d6ab6266; padding:9px 15px;
+}
+.tea-tab,.tea-action {cursor:pointer; pointer-events:auto}
+.tea-tab {position:absolute;top:67px;left:28px;padding:6px 12px;border-left:2px solid #edba69}
+.tea-hint {position:absolute;left:50%;transform:translateX(-50%);bottom:19%;white-space:nowrap}
+.tea-tab:hover,.tea-action:hover,.tea-action:focus-visible {color:#20190f;background:#ffda8d}
+.tea-open #hud {visibility:hidden}
+.tea-dialog {margin:auto;width:min(520px,94vw);max-height:90vh;border:0;padding:0;color:#fff8eb;background:transparent}
+.tea-dialog::backdrop {background:#050911ad;backdrop-filter:blur(5px)}
+.tea-card {padding:clamp(18px,4vw,34px);background:linear-gradient(130deg,#32212bfa,#0c1726fc);border-block:1px solid #e6b868}
+.tea-card small {color:#ffd88c;letter-spacing:.1em;font:600 12px/1.6 Inter,sans-serif}
+.tea-card h2 {font:600 clamp(24px,4vw,36px)/1.08 'Cormorant Garamond',Georgia,serif;margin:14px 0}
+.tea-card p {font:400 16px/1.55 Inter,sans-serif;margin:12px 0}
+.tea-action {margin:9px 6px 0 0}
+.tea-film {margin:auto auto 4vh;width:min(740px,95vw)}
+.tea-film::backdrop {background:linear-gradient(#0009,transparent 10%,transparent 65%,#000b);backdrop-filter:none}
+.tea-film .tea-card {padding:14px 22px;text-align:center;background:linear-gradient(90deg,transparent,#101420ed 14% 86%,transparent)}
+.tea-film p {margin:4px auto;max-width:86%}
+.tea-end {margin-top:14px;font:500 14px/1.5 Inter,sans-serif;color:#ffdc93}
+#city-restored .tea-action {pointer-events:auto}
+@media(max-height:540px){.tea-film .tea-card{padding:6px}.tea-film p{font-size:13px}.tea-action{padding:5px 9px}}
+
+
+.tea-dialog.tea-trial{margin:3vh auto auto;width:min(740px,98vw)}
+.tea-trial::backdrop{background:linear-gradient(#09092066,transparent 30%);backdrop-filter:none}
+.tea-trial .tea-card{padding:9px 18px;background:linear-gradient(90deg,transparent,#101320eb 15% 85%,transparent)}
+.tea-trial p{font-weight:600;letter-spacing:.03em}
+.tea-help{font:500 clamp(11px,1.5vw,14px)/1.4 Inter,sans-serif;color:#cdeaff;text-shadow:0 1px 4px black}

@@ -1,0 +1,11 @@
+# Local captures and editor backups
+/*.jpg
+*.blend1
+/src/* - Copy.js
+__pycache__/
+node_modules/
+.env
+.env.*
+*.log
+Thumbs.db
+.DS_Store
